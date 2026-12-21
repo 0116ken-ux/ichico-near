@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ICHICO近くの店</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ICHICO近く"><meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
+<link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<header>
+  <div class="loc"><div><strong id="where">現在地を確認中…</strong><span id="count"></span></div>
+    <button id="relocate" type="button">現在地を更新</button></div>
+  <div id="places" hidden><p id="locmsg"></p><div class="scroll" id="stations"></div></div>
+  <input id="q" type="search" placeholder="店名・業種・住所で探す" aria-label="店名・業種・住所で探す" autocomplete="off" enterkeyhint="search">
+  <div class="seg" id="rate" role="group" aria-label="還元率"><button data-v="">すべて</button><button data-v="30">30%の店</button><button data-v="10">10%の店</button></div>
+  <div class="scroll" id="cats" role="group" aria-label="絞り込み"></div>
+</header>
+<main>
+  <ol id="list"></ol><button id="more" type="button" hidden>もっと見る</button>
+  <div id="mapwrap" hidden><div id="map"></div><div class="legend"><i class="d30"></i>30%<i class="d10"></i>10%</div></div>
+  <footer id="foot"></footer>
+</main>
+<nav><button id="tabList" type="button">近い順リスト</button><button id="tabMap" type="button">地図</button></nav>
+<dialog id="sheet"><div id="sheetBody"></div><button id="close" type="button">閉じる</button></dialog>
+<script src="vendor/leaflet.js"></script><script src="app.js"></script>
+</body></html>
