@@ -20,6 +20,8 @@ main{padding-bottom:calc(env(safe-area-inset-bottom) + 76px)}
 .dist{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
 .empty{padding:32px 16px;text-align:center;color:var(--sub)}#more{display:block;margin:16px auto}
 #mapwrap{position:relative}#map{height:calc(100dvh - var(--hh,260px) - env(safe-area-inset-bottom) - 66px);min-height:260px;z-index:0}
+#names{position:absolute;top:10px;left:10px;z-index:500;font-size:14px}
+.tag{color:#1b211d;font:600 12px/18px -apple-system,"Hiragino Sans",sans-serif;white-space:nowrap;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff,0 0 3px #fff,0 0 4px #fff}
 .legend{position:absolute;top:10px;right:10px;z-index:500;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 10px;font-size:13px}
 .legend i{display:inline-block;border-radius:50%;margin:0 4px 0 6px;vertical-align:-1px}.d30{width:13px;height:13px;background:#c8371b}.d10{width:11px;height:11px;border:3px solid #3c5a78;background:#fff}
 footer{padding:16px;color:var(--sub);font-size:13px}footer a{color:inherit}
