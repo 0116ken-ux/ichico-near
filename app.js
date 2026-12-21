@@ -58,7 +58,7 @@ function drawMap(){
   document.documentElement.style.setProperty('--hh',document.querySelector('header').offsetHeight+'px');
   const c=S.pos||{y:35.7210,x:139.9273};
   if(!map){
-    map=L.map('map',{preferCanvas:true,zoomControl:false}).setView([c.y,c.x],16);
+    map=L.map('map',{preferCanvas:true,zoomControl:false}).setView([c.y,c.x],15);
     L.tileLayer('https://cyberjapandata.gsi.go.jp/xyz/pale/{z}/{x}/{y}.png',{maxZoom:20,maxNativeZoom:18,attribution:'<a href="https://maps.gsi.go.jp/development/ichiran.html">地理院タイル</a>'}).addTo(map);
     layer=L.layerGroup().addTo(map);tags=L.layerGroup().addTo(map);map.on('moveend resize',drawTags);
   }
