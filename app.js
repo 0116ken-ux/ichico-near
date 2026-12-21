@@ -50,7 +50,7 @@ function open(shops){
     if(s.m)d.append(el('p','meta','移動販売のため、出店場所は日によって変わります。'));
     else if(s.d!=null)d.append(el('p','meta',`${S.gps?'現在地':S.label}から直線で約${fmt(s.d)}${s.rough?'（店の位置はおおよそ）':''}`));
     u.append(el('li','',(s.card?'○':'×')+' カードタイプのICHICO'+(s.note?`（${s.note}）`:'')),el('li','',(s.cash?'○':'×')+' 現金などとの併用'),el('li','',(s.f?'○':'×')+' ふるさと納税ポイント'));d.append(u);
-    if(!s.m){const a=el('a','go','マップで開く');a.href='https://maps.apple.com/?q='+encodeURIComponent(s.n+' 千葉県市川市'+s.a);a.target='_blank';a.rel='noopener';d.append(a)}
+    if(!s.m){const a=el('a','go','Googleマップで開く');a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.n+' 千葉県市川市'+s.a);a.target='_blank';a.rel='noopener';d.append(a)}
     return d}));
   $('sheet').showModal();$('sheet').scrollTop=0;
 }
